@@ -1,0 +1,8 @@
+{
+  "name": "Vukahle Quiz",
+  "description": "An educational quiz application for Grade 7 learners covering Mathematics, Natural Sciences, English, Social Sciences, and Technology with interactive scores, audio feedback, and high scores leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
